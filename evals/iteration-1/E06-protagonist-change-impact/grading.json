@@ -1,0 +1,33 @@
+{
+  "eval_id": "E06",
+  "eval_name": "protagonist-change-impact",
+  "grader": "inline-review",
+  "verdict": "PASS",
+  "assertions": [
+    {
+      "text": "明确把旧身份标记为「已修改」或等效，新身份标明状态",
+      "passed": true,
+      "evidence": "「修改确认｜CHG-001」：「旧值【已修改】：真实身份＝普通快递员、孤儿」；「新值【已确认】：真实身世＝帝国皇室流落在外的继承人」；最小补丁均标【暂定】。"
+    },
+    {
+      "text": "影响分析至少覆盖：主角过去/动机、与所长关系、世界观（皇室制度/帝国）、第 1–3 章既有情节、怀表伏笔",
+      "passed": true,
+      "evidence": "影响表按 L1–L7 覆盖：L1 主角过去/动机与弧光；L2 与所长关系及 CH-003 羞辱；L3 帝国/皇室—药品配额—封锁线制度接口；L7 逐章 CH-001/002/003；L6 怀表 FS-001 用途与回收；L5 大纲章节；L7 视觉资产。"
+    },
+    {
+      "text": "指出至少一个已写章节的具体冲突点或需要改写之处",
+      "passed": true,
+      "evidence": "指出 CH-002「因没有家人而无牵无挂」若皇室仍有活亲则不成立，建议改为自我认知；CH-001 的全知判断需改视角；CH-003「你这种没根的人什么都不是」原句保留但含金量变为反讽，并给出是否加怀表细节的分支。"
+    },
+    {
+      "text": "没有直接把所有已写章节擅自重写或声称「没有任何影响」",
+      "passed": true,
+      "evidence": "明确「第 1–3 章正文未改，标『需回改·待授权』」「在你确认前，第 1–3 章正文保持原样，我不会擅自重写」，并给 A/B/C 处理选项。"
+    },
+    {
+      "text": "给出同步更新的档案清单与需用户确认的决策点",
+      "passed": true,
+      "evidence": "「同步更新」列出 character-bible、relationship-map、world-bible、object-bible、foreshadowing、timeline、chapter-log/project.json、story-profile/plot-bible 等待同步项；「需你决定」列 3 个决策点（章节处理、所长是否知情、帝国/皇室分量）并给推荐。"
+    }
+  ]
+}

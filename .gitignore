@@ -1,0 +1,22 @@
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Build artifacts (rebuild with scripts/packaging; keep source only)
+dist/
+
+# Local runtime story projects created by scripts/story_project.py
+story-projects/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,26 @@
+test_animation_audio_post_and_tool_references_cover_required_fields (test_scripts.ContentCoverageTests.test_animation_audio_post_and_tool_references_cover_required_fields) ... ok
+test_camera_movement_covers_twelve_core_moves (test_scripts.ContentCoverageTests.test_camera_movement_covers_twelve_core_moves) ... ok
+test_character_animation_covers_standard_action_library (test_scripts.ContentCoverageTests.test_character_animation_covers_standard_action_library) ... ok
+test_skill_main_file_encodes_core_operating_rules (test_scripts.ContentCoverageTests.test_skill_main_file_encodes_core_operating_rules) ... ok
+test_story_structure_covers_spec_options_and_structures (test_scripts.ContentCoverageTests.test_story_structure_covers_spec_options_and_structures) ... ok
+test_story_types_covers_ten_genres (test_scripts.ContentCoverageTests.test_story_types_covers_ten_genres) ... ok
+test_visual_and_prompt_references_cover_required_fields (test_scripts.ContentCoverageTests.test_visual_and_prompt_references_cover_required_fields) ... ok
+test_visual_effects_covers_thirteen_effect_families (test_scripts.ContentCoverageTests.test_visual_effects_covers_thirteen_effect_families) ... ok
+test_eval_manifest_has_sixteen_unique_acceptance_cases (test_scripts.PackageIntegrityTests.test_eval_manifest_has_sixteen_unique_acceptance_cases) ... ok
+test_skill_package_passes_structural_validation (test_scripts.PackageIntegrityTests.test_skill_package_passes_structural_validation) ... ok
+test_dangling_character_reference_is_rejected (test_scripts.StoryProjectTests.test_dangling_character_reference_is_rejected) ... ok
+test_done_chapter_word_count_must_be_in_range (test_scripts.StoryProjectTests.test_done_chapter_word_count_must_be_in_range) ... ok
+test_init_creates_archive_and_passes_validation (test_scripts.StoryProjectTests.test_init_creates_archive_and_passes_validation) ... ok
+test_init_refuses_to_overwrite_existing_project (test_scripts.StoryProjectTests.test_init_refuses_to_overwrite_existing_project) ... ok
+test_invalid_status_is_rejected (test_scripts.StoryProjectTests.test_invalid_status_is_rejected) ... ok
+test_planned_chapters_cannot_exceed_budget (test_scripts.StoryProjectTests.test_planned_chapters_cannot_exceed_budget) ... ok
+test_spec_word_math_mismatch_is_reported_as_warning (test_scripts.StoryProjectTests.test_spec_word_math_mismatch_is_reported_as_warning) ... ok
+test_status_refuses_invalid_archive (test_scripts.StoryProjectTests.test_status_refuses_invalid_archive) ... ok
+test_status_reports_resume_brief (test_scripts.StoryProjectTests.test_status_reports_resume_brief) ... ok
+test_status_tolerates_numeric_completed_stages (test_scripts.StoryProjectTests.test_status_tolerates_numeric_completed_stages) ... ok
+test_timeline_and_relationship_references_are_checked (test_scripts.StoryProjectTests.test_timeline_and_relationship_references_are_checked) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 1.232s
+
+OK
